@@ -1,0 +1,14 @@
+{
+  "input_file": "/home/shared/Projects/Tdst/lab1/project/data/exercise.csv",
+  "input_sha256": "80706ce8729207cf21932b40c542fed9849aa294c8254ce71a540c5849efada3",
+  "total_messages": 8,
+  "label_counts": {
+    "ham": 4,
+    "spam": 4
+  },
+  "runtime": {
+    "python_executable": "/home/shared/Projects/Tdst/lab1/.venv/bin/python3",
+    "python_version": "3.13.18",
+    "working_directory": "/home/shared/Projects/Tdst/lab1/project"
+  }
+}
